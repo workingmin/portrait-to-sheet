@@ -1,0 +1,27 @@
+[project]
+name = "portrait-to-sheet"
+version = "0.1.0"
+description = "Local portrait analysis and character turnaround asset pipeline"
+requires-python = ">=3.11"
+dependencies = [
+  "requests>=2.32.0",
+  "PyYAML>=6.0",
+  "Pillow>=10.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+  "ruff>=0.8.0",
+]
+
+[project.scripts]
+portrait-to-sheet = "portrait_to_sheet.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

@@ -149,6 +149,26 @@ activemq-data/
 # SageMath parsed files
 *.sage.py
 
+# Local generated data
+data/input/*
+data/prompts/*
+data/character_cards/*
+data/outputs/*
+!data/input/.gitkeep
+!data/prompts/.gitkeep
+!data/character_cards/.gitkeep
+!data/outputs/.gitkeep
+
+# Python caches and local editor/tool state
+__pycache__/
+*.py[codz]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# macOS local metadata
+.DS_Store
+
 # Environments
 .env
 .envrc
@@ -199,12 +219,12 @@ cython_debug/
 #   Learn more at https://abstra.io/docs
 .abstra/
 
-# Visual Studio Code
-#   Visual Studio Code specific template is maintained in a separate VisualStudioCode.gitignore that
-#   can be found at https://github.com/github/gitignore/blob/main/Global/VisualStudioCode.gitignore
-#   and can be added to the global gitignore or merged into this file. However, if you prefer, you
-#   could uncomment the following to ignore the entire vscode folder
-# .vscode/
+# Visual Studio Code local state and editor indexes
+.vscode/
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
 # Temporary file for partial code execution
 tempCodeRunnerFile.py
 

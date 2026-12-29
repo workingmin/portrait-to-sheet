@@ -1,0 +1,18 @@
+data_dir: data
+input_dir: data/input
+prompt_dir: data/prompts
+character_dir: data/character_cards
+output_dir: data/outputs
+
+ollama:
+  host: http://127.0.0.1:11434
+  timeout: 120
+
+models:
+  vlm: qwen2.5vl:7b
+  text: qwen2.5:7b
+
+generation:
+  provider: placeholder
+  output_format: png
+  default_resolution: 1024x1024
